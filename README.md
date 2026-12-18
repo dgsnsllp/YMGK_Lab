@@ -13,6 +13,8 @@ Bu depo, **YMGK** laboratuvar ödevleri ve çalışma raporlarını içermektedi
 | **Lab 5**   | `tırsan-5.pdf`  | PDF  |
 | **Lab 6**   | `tırsan-6.pdf`  | PDF  |
 | **Lab 7**   | `tırsan-7.pdf`  | PDF  |
+| **Makine Tanıtım** | `Tırsan Treyler – Otomatik Şasi Kaynak Hücresi Makine Tanıtım Dokümanı.pdf` | PDF |
+| **C-SWOT Analizi** | `Tırsan Treyler – Otomatik Şasi Kaynak Hücresi C-SWOT Analizi (TRS-DOC-02) (1).pdf` | PDF |
 
 ## 👤 Öğrenci Bilgileri
 - **Ad Soyad:** Mahmut DAĞAŞAN
